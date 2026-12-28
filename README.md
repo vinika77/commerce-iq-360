@@ -42,12 +42,23 @@ Commerce IQ 360 is an end-to-end data analytics project that analyses e-commerce
 ### Payments
 ![Payment Dashboard](Dashboard_Screenshots/payment_dash.png)
 
+## 🔍 Key Insights
+- **Category:** Electronics led with about 203K, 51% of revenue
+- **Product:** Backpack earned the most (88K, 22%), while Pen Set sold the most units (47)
+- **Trend:** Revenue was lowest in February (45K) and peaked in April (101K)
+- **Customers:** 21 of 30 customers (70%) made repeat purchases
+- **Top customer:** Customer 25 generated 38K, about 10% of revenue
+- **City:** Pokhara led revenue with 115K (29%), while Kathmandu had the most customers (9)
+- **Payments:** Card led by value (113K) and tied with Cash on Delivery by count (22 each)
+- **Order status:** 82.5% delivered, 11.25% shipped and 6.25% cancelled
+
 ## 💡 Recommendations
-- Track product-level revenue to identify high and low performers
-- Monitor order status to understand completion and cancellation patterns
-- Review monthly revenue trends to spot changes in sales
-- Use city-level analysis to guide regional marketing
-- Monitor payment methods to understand customer preferences
+- Prioritise stock for Electronics and Backpacks
+- Investigate why orders fell to 9 in February
+- Reward repeat customers with a loyalty offer
+- Bundle low-priced Stationery items with higher-value products
+- Focus marketing on Lalitpur, the lowest-revenue city (28K)
+- Review the reasons behind the 5 cancelled orders
 
 ## 📁 Repository Files
 - `Commerce_IQ_360_Analysis.sql`: SQL analysis queries
