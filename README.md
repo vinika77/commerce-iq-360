@@ -1,71 +1,63 @@
 # Commerce IQ 360 – E-commerce Sales Analysis
 
 ## 📌 Project Overview
-Commerce IQ 360 is an end-to-end data analytics project focused on analyzing e-commerce sales data to understand business performance, customer behavior, product performance, and payment trends.
+Commerce IQ 360 is an end-to-end data analytics project that analyses e-commerce sales data using SQL and Power BI to measure business performance and support data-driven decisions.
 
-The project uses **MySQL, SQL, and Microsoft Power BI** to transform raw data into meaningful business insights through data analysis and interactive dashboards.
+## 🛠️ Tools Used
+- **MySQL:** data analysis and KPI calculation
+- **Power BI:** interactive dashboard and visualisation
 
-## 🎯 Project Objectives
-- Analyze overall e-commerce sales performance.
-- Identify top-performing products and product categories.
-- Understand customer and order trends.
-- Analyze payment methods and transaction patterns.
-- Track revenue and key business performance indicators (KPIs).
-- Build an interactive Power BI dashboard for business decision-making.
-
-## 🛠️ Tools & Technologies
-- **MySQL** – Database management and SQL queries.
-- **SQL** – Data cleaning, exploration, joins, aggregations, and business analysis.
-- **Microsoft Power BI** – Interactive dashboards and data visualization.
-- **DAX** – KPI calculations and measures.
-- **Power Query** – Data preparation and transformation.
-
-## 📂 Dataset Description
-The project uses six related tables:
-
-| Table | Description |
+## 📊 Key Metrics
+| Metric | Value |
 |---|---|
-| Customers | Customer information and location |
-| Orders | Order dates and order status |
-| Order Items | Products, quantities, and unit prices |
-| Products | Product names and categories |
-| Sellers | Seller information |
-| Payments | Payment methods and amounts |
-
-## 📊 Key KPIs
-The current practice dataset contains:
-
-| KPI | Value |
-|---|---:|
 | Total Revenue | 395,750 |
 | Total Orders | 80 |
 | Total Customers | 30 |
 | Total Quantity Sold | 312 |
 | Average Order Value | 4,946.88 |
+| Average Units per Order | 3.9 |
 
-*Note: These figures are based on the current sample dataset and are not real company figures.*
+## 🔎 Analysis Areas
+- Product and category revenue performance
+- Top-performing products
+- Monthly revenue trends
+- Revenue by customer city
+- Order status distribution
+- Payment method distribution
 
-## 📈 Power BI Dashboard
-The dashboard includes:
-- Revenue by Product Category
-- Orders by Status
-- Monthly Revenue Trend
-- Top 5 Products by Revenue
-- Revenue by City
-- Payment Transactions by Method
-- Interactive slicers for Order Date, City, and Order Status
-- KPI cards for overall business performance
+## 🖼️ Dashboard
 
-## 🧮 SQL Skills Applied
-- SELECT, WHERE, ORDER BY
-- GROUP BY and aggregate functions
-- CASE statements and COALESCE
-- INNER JOIN, LEFT JOIN, RIGHT JOIN
-- Subqueries
-- Common Table Expressions (CTEs)
-- Window Functions
-- Data quality and relationship checks
-- Business-focused analytical queries
+### Overview
+![Overview Dashboard](Dashboard_Screenshots/Overview_dash.png)
+
+### Sales
+![Sales Dashboard](Dashboard_Screenshots/sales_dash.png)
+
+### Customers
+![Customers Dashboard](Dashboard_Screenshots/customers_dash.png)
+
+### Products
+![Product Dashboard](Dashboard_Screenshots/product_dash.png)
+
+### Payments
+![Payment Dashboard](Dashboard_Screenshots/payment_dash.png)
+
+## 💡 Recommendations
+- Track product-level revenue to identify high and low performers
+- Monitor order status to understand completion and cancellation patterns
+- Review monthly revenue trends to spot changes in sales
+- Use city-level analysis to guide regional marketing
+- Monitor payment methods to understand customer preferences
+
+## 📁 Repository Files
+- `Commerce_IQ_360_Analysis.sql`: SQL analysis queries
+- `commerce iq dataset.pbix`: Power BI dashboard
+- `Dashboard_Screenshots/`: dashboard images
+
+## ✅ Conclusion
+This project shows how SQL and Power BI can work together to calculate business KPIs, identify performance patterns and support business decisions.
+
+*Note: Results are based on a small practice dataset and do not represent actual company performance.*
 
 ## 📁 Project Structure
 ```text
